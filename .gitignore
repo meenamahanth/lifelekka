@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.netlify/
+playwright-report/
+test-results/
+LifeLekka.html
